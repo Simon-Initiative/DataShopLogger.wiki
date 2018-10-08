@@ -23,7 +23,7 @@ Each student/tutor session consists of a session start, one or more sets of stud
 
 E.g. for most student/tutor interaction you will be using the code to document the following state transitions:
 
-<table><tr><td>
+<table width="200"><tr><td>
 [[/images/logger-state-diagram.png|Logger Library State Diagram]]
 </td></tr></table>
 
