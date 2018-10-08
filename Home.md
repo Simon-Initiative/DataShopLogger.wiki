@@ -40,9 +40,9 @@ In the diagram Attempt marks the event that a student acted on an interface to g
 
 1. The singular point of contact for any learning activity developer is the semantic layer. This is where you express a student's interactions with your learning software in a way that can be readily analyzed by both machines and humans. 
 
-2.
+2. Data and messages going to the LRS (in a lot of cases DataShop) need to be encoded such that a machine can read them and process them. By default the logging library supports the DataShop format but its design allows other encoders to be used. Currently xAPI and Caliper encoders are in the works.
 
-3.
+3. Finally there is the transport layer, which ensures that messages get transmitted to the log (message capture) server. In this part of the library we use mechanisms such as bundling to make sure we do not flood any server we send to.
 
 # Using the logging library
 
