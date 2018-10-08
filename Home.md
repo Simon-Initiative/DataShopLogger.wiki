@@ -23,16 +23,12 @@ Each student/tutor session consists of a session start, one or more sets of stud
 
 E.g. for most student/tutor interaction you will be using the code to document the following state transitions:
 
-<table width="200"><tr><td>
 ![Logging states](http://ctat.pact.cs.cmu.edu/images/wiki/logging-state-transitions.png)
-</td></tr></table>
 
 The actions in steps 2 and 3 form a pair linked together by a Transaction ID. We log interactions this way so that later log analysis can match up a student's action with the
 proper tutor response or evaluation. Therefore the execution diagram above can be thought of as a series of student-action/tutor-evaluation transactions. 
 
-<table width="200"><tr><td>
 ![Image](http://ctat.pact.cs.cmu.edu/images/wiki/logging-session.png)
-</td></tr></table>
 
 In the diagram Attempt marks the event that a student acted on an interface to generate an SAI. For example if a student typed in "Hello World" into text input area "textinput1" the interface will generate an SAI with S("textinput1"),A("UpdateTextField"),I("Hello World").
 
