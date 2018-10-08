@@ -38,6 +38,12 @@ In the diagram Attempt marks the event that a student acted on an interface to g
 [[/images/logging-architecture.png|How it Works]]
 </td></tr></table>
 
+1. The singular point of contact for any learning activity developer is the semantic layer. This is where you express a student's interactions with your learning software in a way that can be readily analyzed by both machines and humans. 
+
+2.
+
+3.
+
 # Using the logging library
 
 Most users will not need to do more than listen to log message traffic that gets sent from the interface to the log server (or your own logging script). We've made this quite easy and can be done by adding a few lines of Javascript code in your existing tutor. Take a look at the example below:
