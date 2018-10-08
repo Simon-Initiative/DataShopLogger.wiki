@@ -1,5 +1,3 @@
-Welcome to the DataShopLogger wiki!
-
 ## Table of Contents
 1. [Overview](#overview)
 1. [Architecture](#architecture)
@@ -13,11 +11,9 @@ Welcome to the DataShopLogger wiki!
 
 # Overview
 
-In the past, we received a lot of requests for our ActionScript logging library from developers of Flash-based educational materials who wanted to log to DataShop or some other system that accepts student activity data. To this end we're providing documentation here on how our JavaScript logging library can be included in any HTML-based tutoring system and how it can be configured to log to a variety of log services.
+DataShop is a learner record store (LRS) specifically designed to take in transactional student input evaluation data. In other words, the database is ideally suited for data that records a learning session between a student and an intelligent tutor. However, the library itself can be used in a number of other student logging scenarios and other data formats. 
 
-**Purpose**: the logging library allows you to inform a log server of the activities and tutor evaluations of a student interacting with an intelligent tutor.
-
-The logging library is geared towards tutors that communicate interactions using Selection-Action-Input triples (SAIs), each of which can be thought of as a Subject-Verb-IndirectObject sentence describing a student's interaction. The library is meant to log both the student's interactions (encoded as SAIs) and the tutor's responses about SAIs, as well as other interactions with the tutor interface.
+The logging library is geared towards tutors and activities that communicate interactions using Selection-Action-Input triples (SAIs), each of which can be thought of as a Subject-Verb-IndirectObject sentence describing a student's interaction. The library is meant to log both the student's interactions (encoded as SAIs) and the tutor's responses about SAIs, as well as other interactions with the tutor interface.
 
 Each student/tutor session consists of a session start, one or more sets of student-to-tutor/tutor-to-student message pairs and a session end. Please see the diagram below that illustrates the most basic series of logging steps:
 
