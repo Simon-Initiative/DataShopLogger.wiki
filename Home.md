@@ -2,6 +2,7 @@ Welcome to the DataShopLogger wiki!
 
 ## Table of Contents
 1. [Overview](#overview)
+1. [Architecture](#architecture)
 1. [Using the built-in logging library](#using-the-built-in-logging-library)
    1. [Basic Usage Example: Initializing the library](#basic-usage-example)
    1. [Logging a Student's Attempt](#logging-a-students-attempt)
@@ -31,7 +32,10 @@ proper tutor response or evaluation. Therefore the execution diagram above can b
 
 In the diagram Attempt marks the event that a student acted on an interface to generate an SAI. For example if a student typed in "Hello World" into text input area "textinput1" the interface will generate an SAI with S("textinput1"),A("UpdateTextField"),I("Hello World").
 
-# Using the built-in logging library
+# Architecture
+
+
+# Using the logging library
 
 Most users will not need to do more than listen to log message traffic that gets sent from the interface to the log server (or your own logging script). We've made this quite easy and can be done by adding a few lines of Javascript code in your existing tutor. Take a look at the example below:
 
