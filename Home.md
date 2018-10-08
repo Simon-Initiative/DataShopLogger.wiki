@@ -34,6 +34,9 @@ In the diagram Attempt marks the event that a student acted on an interface to g
 
 # Architecture
 
+<table><tr><td>
+[[/images/logging-architecture.png|How it Works]]
+</td></tr></table>
 
 # Using the logging library
 
