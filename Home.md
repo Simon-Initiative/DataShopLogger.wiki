@@ -35,11 +35,15 @@ In the diagram Attempt marks the event that a student acted on an interface to g
 
 # Installation and Build
 
-After pulling from the git repository:
+First, make sure you have NPM installed on your machine:
+
+https://www.npmjs.com/get-npm
+
+After pulling from the git repository run:
 
   npm install
 
-To do a continous build for development purposes:
+To do a continuous build for development purposes:
 
   npm run dev
 
@@ -47,8 +51,7 @@ To do a build that will be saved into ./lib,
 
   npm run build
 
-We encourage new developers and users to first try out our tests and
-examples. To see the code in action execute:
+We encourage new developers and users to first try out our tests and examples. To see the code in action execute:
 
   npm run test
 
