@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [Overview](#overview)
-1. [Installation & Build](#installation-&-build)
+1. [Installation and Build](#installation-and-build)
 1. [Architecture](#architecture)
 1. [Using the built-in logging library](#using-the-built-in-logging-library)
    1. [Basic Usage Example: Initializing the library](#basic-usage-example)
@@ -33,7 +33,7 @@ proper tutor response or evaluation. Therefore the execution diagram above can b
 
 In the diagram Attempt marks the event that a student acted on an interface to generate an SAI. For example if a student typed in "Hello World" into text input area "textinput1" the interface will generate an SAI with S("textinput1"),A("UpdateTextField"),I("Hello World").
 
-# Installation & Build
+# Installation and Build
 
 After pulling from the git repository:
 
