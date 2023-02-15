@@ -328,9 +328,31 @@ Interaction Methods
      * `String` The transaction id. 
    * Description: Send a tool message to the logging service for the student's attempt.
 
+* **logInterfaceHintRequest**(_aSelection_, _anAction_, _anInput_)
+   * Arguments: 
+     * _aSelection _- `String` or `Array<String>` Selection(s): use an array to send multiple selections. 
+     * _anAction_ - `String` Action(s): use an array to send multiple actions.
+     * _anInput_ - `String` Input(s): use an array to send multiple inputs. 
+   * Returns:
+     * `String` The transaction id. 
+   * Description: Send a tool message to the logging service for a student's hint request.
+
+* **logHintResponse**(_txID_, _aSelection_, _anAction_, _anInput_, _aSemanticName_, _anEvaluation_, _anAdvice_)
+   * Arguments: 
+     * _txID_ - `String` Transaction id of the corresponding hint request; if null, will use transaction id from last attempt.
+     * _aSelection_ - `String` The component selection.
+     * _anAction_ - `String` The component action. 
+     * _anInput_ - `String` The component input.
+     * _currentHintNumber_ - `Integer` Position of this advice text among all hint texts available; first text is number 1.
+     * _totalHintsAvailable_ - `Integer` Total number of advice texts available for this hint request.  
+     * _anAdvice_ - `String` Success or bug message. 
+   * Returns:
+     * None
+   * Description: Send a tutor message to the logging service for the tutor's response to hint request.
+
 * **logResponse**(_txID_, _aSelection_, _anAction_, _anInput_, _aSemanticName_, _anEvaluation_, _anAdvice_)
    * Arguments: 
-     * _txID_ - `String` A transaction id corresponding to an attempt.
+     * _txID_ - `String` Transaction id of the corresponding attempt; if null, will use transaction id from last attempt.
      * _aSelection_ - `String` The component selection.
      * _anAction_ - `String` The component action. 
      * _anInput_ - `String` The component input.
@@ -343,7 +365,7 @@ Interaction Methods
 
 * **logResponseSAI**(_txID_, _saiObj_, _aSemanticName_, _anEvaluation_, _anAdvice_)
    * Arguments 
-     * _txID_ - `String` A transaction id corresponding to an attempt.
+     * _txID_ - `String` Transaction id of the corresponding attempt; if null, will use transaction id from last attempt.
      * _saiObj_ - `CTATSAI` A **CTATSAI** object containing the selection, action, and input.
      * _aSemanticName_ - `String` A semantic name (e.g., "RESULT").
      * _anEvaluation_ - `String` The evaluation of the attempt, "CORRECT" or "INCORRECT".  
